@@ -1,3 +1,6 @@
+# MY ROBLOX ACCOUNT HAS BEEN FALSELY BANNED... UPDATES WILL CEASE FOR NOW
+Currently, I am not sure when I will update this again. Kinda depends on whether Roblox's stubborn AI will unban my account. **THIS DOES NOT MEAN THIS STYLE WILL NO LONGER RECEIVE UPDATES...** I can always continue on another account if I absolutely have to, which is probably what is going to happen...
+
 # Roblox 2011
 [Download](#download) | 
 [User Ads](#user-ads) | 
